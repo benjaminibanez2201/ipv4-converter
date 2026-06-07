@@ -1,55 +1,40 @@
 # Conversor IPv4
 
-Aplicacion de escritorio en Python con Tkinter para convertir direcciones IPv4 entre formato decimal y binario.
+Aplicacion de escritorio para convertir direcciones IPv4 entre formato decimal y binario.
 
-## Requisitos
+Permite elegir entre dos modos:
 
-- Windows
-- Python 3.12 o superior
-- PyInstaller para generar el ejecutable
+- Decimal a binario
+- Binario a decimal
 
-## Instalacion
+La app valida que cada direccion IPv4 tenga 4 octetos separados por puntos. En decimal, cada octeto debe estar entre 0 y 255. En binario, cada octeto debe tener exactamente 8 bits.
 
-Instala PyInstaller con:
+## Ejemplo
 
-```powershell
-python -m pip install pyinstaller
-```
-
-## Ejecucion desde codigo fuente
-
-Ejecuta la aplicacion con:
-
-```powershell
-python app.py
-```
-
-## Generar ejecutable Windows
-
-Desde la raiz del proyecto, ejecuta:
-
-```powershell
-pyinstaller --onefile --windowed app.py
-```
-
-Tambien puedes usar el script auxiliar:
-
-```powershell
-.\build.ps1
-```
-
-El ejecutable se genera en:
+Entrada en decimal:
 
 ```text
-dist\app.exe
+192.168.1.10
 ```
 
-## Ejecutar el .exe
+Resultado en binario:
 
-Despues de compilar, abre:
-
-```powershell
-.\dist\app.exe
+```text
+11000000.10101000.00000001.00001010
 ```
 
-El ejecutable inicia directamente la interfaz grafica, sin ventana de consola.
+Tambien puedes convertir ese mismo valor binario de vuelta a:
+
+```text
+192.168.1.10
+```
+
+## Descargar la app
+
+Puedes descargar el ejecutable para Windows desde la seccion de Releases:
+
+https://github.com/benjaminibanez2201/ipv4-converter/releases
+
+Descarga el archivo que termina en `.exe`, por ejemplo:
+
+https://github.com/benjaminibanez2201/ipv4-converter/releases/download/v1.0.0/app.exe
